@@ -1,0 +1,768 @@
+{
+  "ROUTE_GUIDES": [
+    {
+      "slug": "istanbul-ankara",
+      "originId": "tr-34",
+      "destId": "tr-06",
+      "originName": "İstanbul",
+      "destName": "Ankara",
+      "category": "domestic",
+      "title": "İstanbul - Ankara Mesafe ve Sürüş Rehberi",
+      "metaDescription": "İstanbul Ankara arası kaç km, arabayla kaç saat sürer? Anadolu Otoyolu (O-4) güzergahı, Bolu Dağı geçişi, dinlenme tesisleri ve yakıt hesabı rehberi.",
+      "roadKm": 450,
+      "directKm": 349,
+      "estimatedDrive": "4 sa 30 dk - 5 sa 15 dk",
+      "estimatedBus": "5 sa 45 dk - 6 sa 30 dk",
+      "estimatedFlight": "1 sa 05 dk (uçuş süresi)",
+      "highways": [
+        "O-4 Anadolu Otoyolu",
+        "E80",
+        "D100 (alternatif)"
+      ],
+      "tollInfo": "O-4 Anadolu Otoyolu ücretlidir; HGS ile geçiş yapılır. Ücretler araç sınıfına göre değişir.",
+      "summary": "Türkiye'nin en yoğun karayolu koridorlarından biri olan İstanbul-Ankara hattı, Avrupa ile İç Anadolu'yu birbirine bağlar.",
+      "paragraphs": [
+        "İstanbul ile Ankara arasındaki karayolu mesafesi O-4 Anadolu Otoyolu üzerinden yaklaşık 450 kilometredir. Şehir içi çıkış trafiğine bağlı olarak yolculuk ortalama 4,5 ile 5,5 saat arasında tamamlanır. Anadolu Yakası'ndan çıkış yapıldığında süre belirgin biçimde kısalabilir.",
+        "Güzergah Kocaeli, Sakarya, Düzce ve Bolu illerinden geçerek Başkent'e ulaşır. Yolun en karakteristik kesimi Bolu Dağı Tüneli ve viyadükleridir. Modern çift tüp tünel sayesinde eski dağ geçişinin virajlı ve zorlu yapısı büyük ölçüde geride bırakılmıştır; ancak kış aylarında sis, buzlanma ve yoğun kar yağışı nedeniyle hız limitleri ve zincir uyarıları dikkatle takip edilmelidir.",
+        "Otoyol boyunca neredeyse her 30-50 kilometrede akaryakıt istasyonu, restoran ve dinlenme tesisi bulunur. Uzun yolculukta her 2 saatte bir kısa mola vermek sürüş güvenliğini artırır."
+      ],
+      "restStops": [
+        {
+          "name": "Sapanca / Hendek Tesisleri",
+          "kmMark": "~130 - 170 km",
+          "note": "Göl çevresi ve Sakarya hattında geniş otoparklı mola noktaları."
+        },
+        {
+          "name": "Bolu Dağı Tesisleri",
+          "kmMark": "~260 km",
+          "note": "Tünel öncesi ve sonrası restoran, market ve kış ekipmanı kontrolü için ideal."
+        },
+        {
+          "name": "Gerede / Kızılcahamam Hattı",
+          "kmMark": "~320 - 380 km",
+          "note": "Ankara girişi öncesi son yakıt ve dinlenme seçenekleri."
+        }
+      ],
+      "drivingTips": [
+        "İstanbul çıkışında hafta içi 07:30-09:30 ve 17:00-20:00 saatleri arasında köprü ve Çamlıca gişelerinde yoğunluk yaşanabilir.",
+        "Kış döneminde (Kasım-Mart) Bolu Dağı geçişinde kış lastiği zorunluluğuna ve ani sis uyarılarına dikkat edin.",
+        "Otoyol boyunca ortalama hız koridorlarına uyulması hem güvenlik hem de ceza riski açısından önemlidir."
+      ],
+      "bestSeason": "İlkbahar ve sonbahar ayları hem hava koşulları hem de Abant-Bolu doğa manzarası açısından en rahat dönemdir.",
+      "alternativeRoute": "Ücretli otoyol yerine D100 devlet karayolu kullanılabilir; ancak yerleşim içi hız limitleri ve trafik ışıkları nedeniyle süre yaklaşık 1-1,5 saat uzayabilir."
+    },
+    {
+      "slug": "istanbul-izmir",
+      "originId": "tr-34",
+      "destId": "tr-35",
+      "originName": "İstanbul",
+      "destName": "İzmir",
+      "category": "domestic",
+      "title": "İstanbul - İzmir Mesafe ve Sürüş Rehberi",
+      "metaDescription": "İstanbul İzmir arası kaç km, O-5 otoyolu ve Osmangazi Köprüsü üzerinden kaç saat sürer? Güzergah, alternatif yollar ve yakıt planlama rehberi.",
+      "roadKm": 480,
+      "directKm": 327,
+      "estimatedDrive": "4 sa 30 dk - 5 sa 30 dk",
+      "estimatedBus": "6 sa - 7 sa",
+      "estimatedFlight": "1 sa 10 dk (uçuş süresi)",
+      "highways": [
+        "O-5 Gebze-Orhangazi-İzmir Otoyolu",
+        "Osmangazi Köprüsü",
+        "D565 / D200 (alternatif)"
+      ],
+      "tollInfo": "Osmangazi Köprüsü ve O-5 otoyolu ücretlidir. Köprü kullanmak istemeyenler Eskihisar-Topçular feribotunu veya körfez çevresi D100 yolunu tercih edebilir.",
+      "summary": "Marmara ile Ege Bölgesi'ni birbirine bağlayan O-5 otoyolu, İstanbul-İzmir yolculuk süresini önemli ölçüde kısaltmıştır.",
+      "paragraphs": [
+        "İstanbul'dan İzmir'e O-5 Gebze-Orhangazi-İzmir Otoyolu üzerinden gidildiğinde toplam karayolu mesafesi yaklaşık 480 kilometredir. Akıcı trafik koşullarında yolculuk 4,5 ile 5,5 saat arasında tamamlanır.",
+        "Rota; Yalova, Bursa, Balıkesir ve Manisa hattını izleyerek İzmir'e ulaşır. Özellikle yaz tatili başlangıçlarında ve bayram arifelerinde Osmangazi Köprüsü ve Bursa çevre yolu çevresinde yoğunluk artabilir. Erken sabah saatlerinde yola çıkmak ciddi zaman kazandırır.",
+        "Eski körfez yolu tercih edildiğinde mesafe yaklaşık 560 kilometreye çıkar ve süre 7 saati aşabilir. Ancak bütçe odaklı sürüşlerde feribot geçişli alternatif de sıkça değerlendirilir."
+      ],
+      "restStops": [
+        {
+          "name": "Orhangazi / Bursa Çevresi",
+          "kmMark": "~90 - 150 km",
+          "note": "Köprü sonrası ilk kapsamlı dinlenme ve kahvaltı noktaları."
+        },
+        {
+          "name": "Susurluk Tesisleri",
+          "kmMark": "~230 km",
+          "note": "Güzergahın orta noktasında klasik mola bölgesi."
+        },
+        {
+          "name": "Balıkesir - Akhisar Hattı",
+          "kmMark": "~300 - 390 km",
+          "note": "İzmir inişi öncesi yakıt ve dinlenme alanları."
+        }
+      ],
+      "drivingTips": [
+        "Otoyolun bazı kesimlerinde uzun düzlükler bulunduğu için hız sabitleyici ve düzenli mola yorgunluğu azaltır.",
+        "Akhisar-Manisa kesiminde yaz aylarında yüksek sıcaklıklar nedeniyle lastik basıncı ve soğutma suyu kontrol edilmelidir.",
+        "HGS bakiyenizin köprü ve otoyol toplamına yetecek düzeyde olduğunu yola çıkmadan kontrol edin."
+      ],
+      "bestSeason": "Mayıs-Haziran ve Eylül-Ekim ayları Ege trafiğinin daha sakin olduğu ideal dönemlerdir.",
+      "alternativeRoute": "Eskihisar-Topçular arabalı vapuru ile geçiş yapıp Bursa üzerinden D565/D200 devlet yollarını kullanmak otoyol maliyetini düşürür."
+    },
+    {
+      "slug": "ankara-antalya",
+      "originId": "tr-06",
+      "destId": "tr-07",
+      "originName": "Ankara",
+      "destName": "Antalya",
+      "category": "domestic",
+      "title": "Ankara - Antalya Mesafe ve Sürüş Rehberi",
+      "metaDescription": "Ankara Antalya arası kaç km, Afyonkarahisar-Burdur veya Konya güzergahından kaç saat sürer? Toros geçişleri, mola önerileri ve sürüş tavsiyeleri.",
+      "roadKm": 485,
+      "directKm": 386,
+      "estimatedDrive": "5 sa 30 dk - 6 sa 30 dk",
+      "estimatedBus": "7 sa - 8 sa",
+      "estimatedFlight": "1 sa 05 dk (uçuş süresi)",
+      "highways": [
+        "D200",
+        "D650 (Afyon-Burdur-Antalya)",
+        "D695 (Konya-Seydişehir alternatifi)"
+      ],
+      "tollInfo": "Klasik D200/D650 devlet yolları ücretsizdir. Ankara çevresindeki bağlantı otoyolları tercih edilirse ücret oluşabilir.",
+      "summary": "İç Anadolu'yu Akdeniz sahiline bağlayan Ankara-Antalya rotası, iki farklı ana güzergah seçeneğiyle sürücülere esneklik sunar.",
+      "paragraphs": [
+        "Ankara ile Antalya arasındaki karayolu mesafesi Afyonkarahisar-Sandıklı-Burdur hattı üzerinden yaklaşık 485 kilometredir. Ortalama sürüş süresi 5,5 ile 6,5 saat arasındadır. Bu güzergah, bölünmüş yol standardı ve görece düşük rakım geçişleri nedeniyle özellikle kış aylarında daha sık tercih edilir.",
+        "Konya-Seydişehir-Alacabel üzerinden geçen alternatif rota ise yaklaşık 540 kilometre uzunluğundadır. Doğal manzarası etkileyici olsa da Alacabel Geçidi gibi yüksek rakımlı bölgelerde kışın kar ve buzlanma riski daha fazladır.",
+        "Antalya'ya inişte Çubukbeli Geçidi ve kıvrımlı eğimli yol kesimleri bulunur. Motor freni kullanmak ve özellikle ağır vasıta yoğunluğunda takip mesafesini korumak önemlidir."
+      ],
+      "restStops": [
+        {
+          "name": "Polatlı / Sivrihisar",
+          "kmMark": "~80 - 135 km",
+          "note": "Ankara çıkışından sonra ilk yakıt ve mola noktaları."
+        },
+        {
+          "name": "Afyonkarahisar Termal & Dinlenme Alanları",
+          "kmMark": "~255 km",
+          "note": "Yolun tam ortasında geniş tesis ve yemek seçenekleri."
+        },
+        {
+          "name": "Burdur / Bucak Hattı",
+          "kmMark": "~380 - 415 km",
+          "note": "Antalya inişi öncesi son mola bölgesi."
+        }
+      ],
+      "drivingTips": [
+        "Yaz döneminde öğle saatlerinde Çubukbeli inişinde klima kullanımı ve fren ısınmasına dikkat edin.",
+        "Konya-Alacabel hattını kışın kullanacaksanız Karayolları yol durumu duyurularını kontrol edin.",
+        "Salda Gölü veya Isparta göller yöresine kısa uğrama planlıyorsanız +45-90 dakika ek süre ayırın."
+      ],
+      "bestSeason": "Nisan-Mayıs ve Eylül-Kasım ayları hem İç Anadolu hem de Akdeniz iklimi açısından en konforlu dönemdir.",
+      "alternativeRoute": "Konya-Beyşehir veya Konya-Seydişehir hattı manzaralı bir alternatif olarak değerlendirilebilir."
+    },
+    {
+      "slug": "izmir-antalya",
+      "originId": "tr-35",
+      "destId": "tr-07",
+      "originName": "İzmir",
+      "destName": "Antalya",
+      "category": "domestic",
+      "title": "İzmir - Antalya Mesafe ve Sürüş Rehberi",
+      "metaDescription": "İzmir Antalya arası kaç km, Denizli veya Muğla üzerinden kaç saat sürer? Güncel ve gerçekçi güzergah bilgileri, yol profili ve mola durakları.",
+      "roadKm": 455,
+      "directKm": 357,
+      "estimatedDrive": "5 sa 30 dk - 6 sa 30 dk",
+      "estimatedBus": "7 sa - 8 sa",
+      "estimatedFlight": "1 sa 05 dk (uçuş süresi)",
+      "highways": [
+        "O-31 / D320 (Aydın-Denizli)",
+        "D350 (Denizli-Antalya)",
+        "D550 / D400 (kıyı alternatifi)"
+      ],
+      "tollInfo": "O-31 Aydın-Denizli kesimi ücretlidir; D320 ve D350 devlet yolları ücretsizdir.",
+      "summary": "Ege'nin merkezi İzmir'den Akdeniz'in turizm başkenti Antalya'ya uzanan bu rota, dağ geçitleri ve kıyı alternatifleriyle dikkat çeker.",
+      "paragraphs": [
+        "İzmir ile Antalya arasındaki karayolu mesafesi en kısa ve hızlı iç kesim güzergahı olan Aydın-Denizli-Korkuteli (O-31/D320/D350) hattı üzerinden yaklaşık 455 kilometredir. Ortalama sürüş süresi trafik ve geçit yoğunluğuna göre 5,5 ile 6,5 saat arasında değişir.",
+        "Kıyı turizmini de dahil etmek isteyen gezginler Muğla-Fethiye-Kaş (D550/D400) sahil yolunu tercih edebilir. Ancak bu güzergah mesafeyi 520 kilometrenin üzerine çıkarır ve virajlı sahil yapısı nedeniyle sürüş süresi 7,5-9 saate ulaşabilir.",
+        "Denizli sonrasında yer yer rakım yükselişi ve kıvrımlı yol kesimleri bulunduğundan özellikle gece sürüşlerinde dikkatli olunmalıdır."
+      ],
+      "restStops": [
+        {
+          "name": "Aydın / Nazilli Çevresi",
+          "kmMark": "~110 - 155 km",
+          "note": "İlk kahve ve yakıt molası için uygun."
+        },
+        {
+          "name": "Denizli / Serinhisar",
+          "kmMark": "~235 - 275 km",
+          "note": "Pamukkale sapak noktasına yakın geniş tesisler."
+        },
+        {
+          "name": "Korkuteli",
+          "kmMark": "~395 km",
+          "note": "Antalya inişi öncesi serin yayla havasında kısa mola."
+        }
+      ],
+      "drivingTips": [
+        "Denizli üzerinden giderken ağır vasıta sollamalarında görüş mesafesinden emin olun.",
+        "Muğla-Kaş kıyı yolunu seçecekseniz gün ışığında sürüş planlamak hem güvenlik hem manzara açısından daha iyidir.",
+        "Yazın sıcak saatlerde yola çıkmadan önce araç suyunu ve lastik basınçlarını mutlaka kontrol edin."
+      ],
+      "bestSeason": "İlkbahar (Nisan-Haziran) ve sonbahar (Eylül-Kasım) ayları yoğun yaz trafiği olmadan yolculuk için idealdir.",
+      "alternativeRoute": "Fethiye, Ölüdeniz, Kalkan ve Kaş duraklarını görmek isteyenler için D400 sahil güzergahı eşsiz bir tatil rotası sunar."
+    },
+    {
+      "slug": "istanbul-trabzon",
+      "originId": "tr-34",
+      "destId": "tr-61",
+      "originName": "İstanbul",
+      "destName": "Trabzon",
+      "category": "domestic",
+      "title": "İstanbul - Trabzon Mesafe ve Sürüş Rehberi",
+      "metaDescription": "İstanbul Trabzon arası kaç km, arabayla kaç saat sürer? Karadeniz Sahil Yolu (D010) ve iç güzergah karşılaştırması, mola önerileri.",
+      "roadKm": 1065,
+      "directKm": 901,
+      "estimatedDrive": "12 sa - 13 sa 30 dk",
+      "estimatedBus": "15 sa - 17 sa",
+      "estimatedFlight": "1 sa 45 dk (uçuş süresi)",
+      "highways": [
+        "O-4 Anadolu Otoyolu",
+        "D100 / D010 Karadeniz Sahil Yolu"
+      ],
+      "tollInfo": "Bolu/Gerede kesimine kadar O-4 ücretlidir; Merzifon-Samsun-Trabzon devlet yolları ücretsizdir.",
+      "summary": "Türkiye'nin batısından Doğu Karadeniz'e uzanan 1.000 km üzeri bu uzun yol güzergahı, planlı mola ve dinlenme gerektirir.",
+      "paragraphs": [
+        "İstanbul ile Trabzon arasındaki karayolu mesafesi yaklaşık 1.065 kilometredir. Molalarla birlikte tek şoför için oldukça yorucu olabilen bu yolculuk, sürüş süresi olarak ortalama 12 ile 13,5 saat sürer. Uzmanlar bu mesafede iki şoförle sürüş yapılmasını veya Samsun/Ordu civarında konaklamalı plan oluşturulmasını önerir.",
+        "Rota; Kocaeli, Bolu, Gerede, Tosya, Merzifon ve Havza üzerinden Samsun'a iner. Samsun sonrasında D010 Karadeniz Sahil Yolu boyunca Ordu, Giresun ve Rize yönüne doğru deniz manzaralı bir sürüş başlar.",
+        "Karadeniz Sahil Yolu'nda çok sayıda ilçe merkezi, yaya geçidi ve hız kamerası bulunduğundan ortalama hız beklentisini gerçekçi tutmak gerekir."
+      ],
+      "restStops": [
+        {
+          "name": "Bolu / Gerede",
+          "kmMark": "~270 - 320 km",
+          "note": "Uzun yolun ilk büyük dinlenme bölgesi."
+        },
+        {
+          "name": "Tosya / Merzifon",
+          "kmMark": "~490 - 590 km",
+          "note": "İç kesimde yakıt ve yemek molası için ideal."
+        },
+        {
+          "name": "Samsun / Ordu",
+          "kmMark": "~735 - 885 km",
+          "note": "Konaklama için en uygun ara duraklar."
+        }
+      ],
+      "drivingTips": [
+        "1.000 km üzerindeki sürüşlerde en az 3-4 kez 15-20 dakikalık mola verin; uykulu araç kullanmaktan kaçının.",
+        "Karadeniz kıyı yolunda yağış sonrası ıslak zemin ve heyelan uyarılarını takip edin.",
+        "İlçe geçişlerindeki hız limitlerine ve radar uyarı tabelalarına uyun."
+      ],
+      "bestSeason": "Haziran-Eylül ayları yayla gezileri için en uygun, yağışın görece daha az olduğu dönemdir.",
+      "alternativeRoute": "Samsun üzerinden sahil yerine zaman zaman Erbaa-Niksar iç hatları kullanılabilir; ancak genellikle D010 en hızlı seçenektir."
+    },
+    {
+      "slug": "ankara-erzurum",
+      "originId": "tr-06",
+      "destId": "tr-25",
+      "originName": "Ankara",
+      "destName": "Erzurum",
+      "category": "domestic",
+      "title": "Ankara - Erzurum Mesafe ve Sürüş Rehberi",
+      "metaDescription": "Ankara Erzurum arası kaç km, arabayla kaç saat sürer? Yozgat-Sivas-Erzincan güzergahı, rakım koşulları ve kış sürüş uyarıları.",
+      "roadKm": 875,
+      "directKm": 717,
+      "estimatedDrive": "9 sa 30 dk - 10 sa 30 dk",
+      "estimatedBus": "12 sa - 14 sa",
+      "estimatedFlight": "1 sa 25 dk (uçuş süresi)",
+      "highways": [
+        "D200 (E88)",
+        "Kırıkkale - Yozgat - Sivas - Erzincan - Erzurum"
+      ],
+      "tollInfo": "Klasik D200 devlet yolu tamamen ücretsizdir.",
+      "summary": "İç Anadolu'dan Doğu Anadolu'nun yüksek yaylalarına uzanan Ankara-Erzurum hattı, geniş bölünmüş yollara sahip ancak kışın dikkat gerektiren bir güzergahtır.",
+      "paragraphs": [
+        "Ankara'dan Erzurum'a karayolu mesafesi D200 (E88) güzergahı üzerinden yaklaşık 875 kilometredir. Ortalama sürüş süresi yol ve mevsim şartlarına göre 9,5 ile 10,5 saat arasında değişir.",
+        "Yolculuk boyunca Kırıkkale, Yozgat, Sivas ve Erzincan illerinden geçilir. Sivas-Erzincan arasındaki Kızıldağ Geçidi (2.190 m) ve Erzincan-Erzurum arasındaki yüksek kesimler, kış aylarında yoğun kar yağışı ve tipiye maruz kalabilir.",
+        "Bölünmüş yol kalitesi genel olarak yüksektir; buna rağmen uzun ve monoton düzlüklerde sürücü dikkati için düzenli mola büyük önem taşır."
+      ],
+      "restStops": [
+        {
+          "name": "Kırıkkale / Yozgat",
+          "kmMark": "~80 - 215 km",
+          "note": "Ankara sonrası ilk kapsamlı dinlenme noktaları."
+        },
+        {
+          "name": "Sivas Merkez",
+          "kmMark": "~440 km",
+          "note": "Yolun tam ortası; yemek, yakıt ve gerekirse konaklama için ideal."
+        },
+        {
+          "name": "Erzincan",
+          "kmMark": "~685 km",
+          "note": "Erzurum öncesi son büyük şehir merkezi."
+        }
+      ],
+      "drivingTips": [
+        "Kışın (Ekim sonu - Nisan başı) kış lastiği, zincir, çekme halatı ve antifriz kontrolü olmadan yola çıkmayın.",
+        "Sabah erken saatlerde yüksek geçitlerde gizli buzlanma riski bulunur.",
+        "Akaryakıt deponuzu özellikle kış aylarında çeyrek deponun altına düşürmemeye özen gösterin."
+      ],
+      "bestSeason": "Mayıs-Ekim ayları kar riski olmadan en güvenli sürüş dönemidir; kayak tatili için kışın güncel yol raporunu kontrol edin.",
+      "alternativeRoute": "Sivas yerine zaman zaman Tokat-Reşadiye-Erzincan bağlantısı tercih edilebilir; ancak D200 en düz ve hızlı hattır."
+    },
+    {
+      "slug": "istanbul-bursa",
+      "originId": "tr-34",
+      "destId": "tr-16",
+      "originName": "İstanbul",
+      "destName": "Bursa",
+      "category": "domestic",
+      "title": "İstanbul - Bursa Mesafe ve Sürüş Rehberi",
+      "metaDescription": "İstanbul Bursa arası kaç km? Osmangazi Köprüsü, feribot ve körfez dolaşma seçeneklerine göre mesafe ve süre karşılaştırması.",
+      "roadKm": 155,
+      "directKm": 91,
+      "estimatedDrive": "1 sa 45 dk - 2 sa 30 dk",
+      "estimatedBus": "2 sa 30 dk - 3 sa 15 dk",
+      "estimatedFlight": "Kara/deniz ulaşımı tercih edilir",
+      "highways": [
+        "O-5 Otoyolu (Osmangazi Köprüsü)",
+        "D575",
+        "İDO / BUDO Feribot bağlantıları"
+      ],
+      "tollInfo": "Osmangazi Köprüsü ve O-5 otoyolu ücretlidir. Feribot + D575 veya körfez yolu alternatif olarak kullanılabilir.",
+      "summary": "Hafta sonu kaçamakları ve iş seyahatleri için Türkiye'nin en popüler kısa mesafe güzergahlarından biridir.",
+      "paragraphs": [
+        "İstanbul ile Bursa arasındaki karayolu mesafesi Osmangazi Köprüsü ve O-5 otoyolu üzerinden yaklaşık 155 kilometredir. Trafik yoğunluğuna göre yolculuk 1 saat 45 dakika ile 2,5 saat arasında tamamlanır.",
+        "Eskihisar-Topçular arabalı vapuru kullanıldığında sürüş yorgunluğu azalır; ancak feribot bekleme ve geçiş süresi hesaba katılmalıdır. Alternatif olarak hızlı deniz otobüsleriyle araçsız ulaşım da oldukça yaygındır.",
+        "İzmit Körfezi'ni karayoluyla ücretsiz dolaşmak mesafeyi yaklaşık 240 kilometreye çıkarır."
+      ],
+      "restStops": [
+        {
+          "name": "Osmangazi Köprüsü Çıkışı / Yalova",
+          "kmMark": "~65 - 80 km",
+          "note": "Köprü sonrası kahve ve yakıt molası için uygun."
+        },
+        {
+          "name": "Orhangazi / Gemlik Hattı",
+          "kmMark": "~105 - 125 km",
+          "note": "İznik Gölü sapağı ve zeytinlikler çevresi."
+        }
+      ],
+      "drivingTips": [
+        "Cuma akşamı ve Pazar dönüş saatlerinde köprü gişelerinde ve İstanbul girişinde yoğunluk oluşabilir.",
+        "Uludağ çıkışı planlıyorsanız kış mevsiminde zincir veya kış lastiği hazırlığı şarttır.",
+        "HGS bakiyenizi çıkıştan önce doğrulayın."
+      ],
+      "bestSeason": "Dört mevsim uygundur; kışın Uludağ, baharda İznik ve Cumalıkızık ziyaretleri öne çıkar.",
+      "alternativeRoute": "Yenikapı/Kabataş deniz otobüsü veya Pendik-Yalova hızlı feribotu özellikle hafta sonu trafiğinden kaçınmak için pratiktir."
+    },
+    {
+      "slug": "istanbul-edirne",
+      "originId": "tr-34",
+      "destId": "tr-22",
+      "originName": "İstanbul",
+      "destName": "Edirne",
+      "category": "domestic",
+      "title": "İstanbul - Edirne Mesafe ve Sürüş Rehberi",
+      "metaDescription": "İstanbul Edirne arası kaç km, O-3 Avrupa Otoyolu üzerinden kaç saat sürer? Trakya güzergahı, gişeler ve Kapıkule bağlantısı.",
+      "roadKm": 235,
+      "directKm": 215,
+      "estimatedDrive": "2 sa 30 dk - 3 sa",
+      "estimatedBus": "3 sa - 3 sa 30 dk",
+      "estimatedFlight": "Karayolu / tren tercih edilir",
+      "highways": [
+        "O-3 Avrupa Otoyolu",
+        "E80",
+        "D100 (ücretsiz alternatif)"
+      ],
+      "tollInfo": "O-3 Avrupa Otoyolu ücretlidir; HGS ile geçiş yapılır.",
+      "summary": "Avrupa'ya açılan kapı olan Edirne, İstanbul'dan hızlı ve konforlu bir otoyol yolculuğuyla ulaşılabilen Trakya merkezidir.",
+      "paragraphs": [
+        "İstanbul ile Edirne arasındaki karayolu mesafesi O-3 Avrupa Otoyolu üzerinden yaklaşık 235 kilometredir. Akıcı trafikte yolculuk 2,5 ile 3 saat arasında tamamlanır.",
+        "Güzergah Silivri, Çorlu, Lüleburgaz ve Babaeski üzerinden ilerler. Düz topoğrafyası sayesinde sürüşü oldukça rahattır; ancak yaz aylarında Avrupa'dan Türkiye'ye giriş-çıkış yapan yoğun trafik nedeniyle özellikle hafta sonlarında gişe ve tesis yoğunluğu artabilir.",
+        "Bulgaristan ve Yunanistan yönüne devam edecek sürücüler için Kapıkule, Hamzabeyli ve İpsala sınır kapıları Edirne merkez çevresinden erişilebilir konumdadır."
+      ],
+      "restStops": [
+        {
+          "name": "Silivri / Selimpaşa",
+          "kmMark": "~65 km",
+          "note": "İstanbul çıkışı sonrası ilk mola."
+        },
+        {
+          "name": "Çorlu / Lüleburgaz Tesisleri",
+          "kmMark": "~110 - 160 km",
+          "note": "Geniş yakıt ve yeme-içme seçenekleri."
+        }
+      ],
+      "drivingTips": [
+        "Trakya otoyolunda açık arazi rüzgarları yüksek hızlarda direksiyon hakimiyetini etkileyebilir.",
+        "Yurt dışına geçecekseniz sınır kapısı canlı yoğunluk durumunu yola çıkmadan kontrol edin.",
+        "D100 alternatifi ücretsizdir ancak ilçe geçişleri nedeniyle süreyi 45-60 dakika uzatabilir."
+      ],
+      "bestSeason": "İlkbahar ve sonbahar ayları hem Selimiye çevresi kültür gezileri hem de sakin trafik için en uygun dönemdir.",
+      "alternativeRoute": "Tekirdağ sahil yolu üzerinden gitmek daha uzun sürer ancak deniz manzaralı keyifli bir rota sunar."
+    },
+    {
+      "slug": "antalya-mersin",
+      "originId": "tr-07",
+      "destId": "tr-33",
+      "originName": "Antalya",
+      "destName": "Mersin",
+      "category": "domestic",
+      "title": "Antalya - Mersin Mesafe ve Sürüş Rehberi",
+      "metaDescription": "Antalya Mersin arası kaç km, D400 Akdeniz Sahil Yolu üzerinden kaç saat sürer? Alanya-Anamur-Silifke güzergahı ve virajlı yol uyarıları.",
+      "roadKm": 490,
+      "directKm": 350,
+      "estimatedDrive": "6 sa 30 dk - 7 sa 30 dk",
+      "estimatedBus": "8 sa 30 dk - 10 sa",
+      "estimatedFlight": "Genellikle karayolu tercih edilir",
+      "highways": [
+        "D400 Akdeniz Sahil Yolu"
+      ],
+      "tollInfo": "D400 Akdeniz Sahil Yolu tamamen ücretsizdir.",
+      "summary": "Türkiye'nin en manzaralı ancak virajlı sahil hatlarından biri olan Antalya-Mersin rotası, sabırlı ve temkinli sürüş gerektirir.",
+      "paragraphs": [
+        "Antalya ile Mersin arasındaki karayolu mesafesi D400 Akdeniz Sahil Yolu üzerinden yaklaşık 490 kilometredir. Yolun bazı bölümleri yeni tüneller ve bölünmüş yollarla iyileştirilmiş olsa da Gazipaşa-Anamur-Aydıncık kesimindeki dağlık ve virajlı yapı nedeniyle sürüş süresi ortalama 6,5 ile 7,5 saat arasında sürer.",
+        "Güzergah boyunca Manavgat, Alanya, Gazipaşa, Anamur, Bozyazı, Aydıncık, Taşucu ve Silifke gibi Akdeniz ilçelerinden geçilir. Deniz ve Toros Dağları manzarası sürüşü görsel açıdan zengin kılar.",
+        "Sürekli vites ve fren kullanımı nedeniyle bu rotada araç tüketimi düz otoyollara göre bir miktar yüksek çıkabilir."
+      ],
+      "restStops": [
+        {
+          "name": "Alanya / Gazipaşa",
+          "kmMark": "~135 - 180 km",
+          "note": "Kıyı hattının en gelişmiş yakıt ve mola noktaları."
+        },
+        {
+          "name": "Anamur",
+          "kmMark": "~265 km",
+          "note": "Yolun tam ortasında muz bahçeleri çevresinde yemek molası."
+        },
+        {
+          "name": "Silifke / Taşucu",
+          "kmMark": "~405 km",
+          "note": "Mersin öncesi son büyük ilçe ve yakıt istasyonları."
+        }
+      ],
+      "drivingTips": [
+        "Gazipaşa-Anamur-Silifke arasındaki virajlarda sollama yapmaktan kaçının ve görüş mesafesine dikkat edin.",
+        "Gece sürüşü yerine gün ışığında yola çıkmak hem güvenlik hem de manzara açısından çok daha uygundur.",
+        "Yazın soğutma sıvısı ve fren sisteminizi kontrol ettirerek yola çıkın."
+      ],
+      "bestSeason": "Nisan-Mayıs ve Eylül-Kasım ayları sıcakların bunaltıcı olmadığı en güzel sürüş dönemleridir.",
+      "alternativeRoute": "Acil ulaşımda Konya/Karaman üzerinden iç güzergah değerlendirilebilir; ancak mesafe belirgin biçimde uzar."
+    },
+    {
+      "slug": "istanbul-sofya",
+      "originId": "tr-34",
+      "destId": "bg-sof",
+      "originName": "İstanbul",
+      "destName": "Sofya",
+      "category": "international",
+      "title": "İstanbul - Sofya (Bulgaristan) Mesafe ve Sınır Geçiş Rehberi",
+      "metaDescription": "İstanbul Sofya arası kaç km, Kapıkule Sınır Kapısı üzerinden kaç saat sürer? Bulgaristan vinyet, yeşil sigorta ve sürüş rehberi.",
+      "roadKm": 555,
+      "directKm": 505,
+      "estimatedDrive": "6 sa - 7 sa (sınır bekleme süresi hariç)",
+      "estimatedBus": "8 sa - 10 sa",
+      "estimatedFlight": "1 sa 15 dk (uçuş süresi)",
+      "highways": [
+        "O-3 Avrupa Otoyolu (TR)",
+        "A4 Maritsa & A1 Trakia Otoyolları (BG)"
+      ],
+      "borderGate": "Kapıkule (TR) / Kapitan Andreevo (BG) veya Hamzabeyli / Lesovo",
+      "tollInfo": "Türkiye'de O-3 HGS ile ücretlidir. Bulgaristan'da e-vinyet (elektronik yol geçiş ücreti) zorunludur.",
+      "summary": "Karayoluyla Avrupa'ya çıkışın en sık kullanılan rotası olan İstanbul-Sofya hattı, sınır evraklarının eksiksiz hazırlanmasını gerektirir.",
+      "paragraphs": [
+        "İstanbul ile Bulgaristan'ın başkenti Sofya arasındaki karayolu mesafesi Kapıkule Sınır Kapısı üzerinden yaklaşık 555 kilometredir. Sınır bekleme süresi hariç sürüş süresi ortalama 6 ile 7 saat arasındadır.",
+        "Türkiye tarafında Edirne'ye kadar O-3 Avrupa Otoyolu kullanılır. Sınır geçildikten sonra Svilengrad, Filibe (Plovdiv) ve A1 Trakia Otoyolu üzerinden Sofya'ya ulaşılır. Yol standartları genel olarak iyidir.",
+        "Sınır geçişinde pasaport/vize geçerliliğinin yanı sıra aracın uluslararası trafik sigortası (Yeşil Sigorta), ruhsat ve şirket/başkası adına kayıtlı araçlarda noter onaylı vekaletname aranır."
+      ],
+      "restStops": [
+        {
+          "name": "Edirne / Kapıkule Öncesi",
+          "kmMark": "~240 km",
+          "note": "Yakıt tamamlama, HGS kontrolü ve gümrük öncesi dinlenme."
+        },
+        {
+          "name": "Filibe (Plovdiv)",
+          "kmMark": "~410 km",
+          "note": "Sofya öncesi mola ve kısa şehir ziyareti için mükemmel durak."
+        }
+      ],
+      "drivingTips": [
+        "Bulgaristan'a girmeden veya girer girmez resmi kanaldan e-vinyet satın alın; vinyetsiz sürüş ciddi para cezasına yol açar.",
+        "Bulgaristan'da gündüz farları zorunludur ve şehir içi/otoyol hız kontrolleri sıktır.",
+        "Yaz tatili döneminde Kapıkule'deki yoğunluğa göre Hamzabeyli Sınır Kapısı alternatif olarak kontrol edilebilir."
+      ],
+      "bestSeason": "İlkbahar ve sonbahar ayları hem sınır yoğunluğunun düşük olması hem de ılıman hava nedeniyle idealdir.",
+      "alternativeRoute": "Yoğun dönemlerde Hamzabeyli-Lesovo veya Dereköy-Malko Tırnovo kapıları değerlendirilebilir."
+    },
+    {
+      "slug": "istanbul-atina",
+      "originId": "tr-34",
+      "destId": "gr-ath",
+      "originName": "İstanbul",
+      "destName": "Atina",
+      "category": "international",
+      "title": "İstanbul - Atina (Yunanistan) Mesafe ve Sınır Geçiş Rehberi",
+      "metaDescription": "İstanbul Atina arası kaç km, İpsala Sınır Kapısı üzerinden arabayla kaç saat sürer? Yunanistan otoyolları, evraklar ve güzergah bilgileri.",
+      "roadKm": 1100,
+      "directKm": 562,
+      "estimatedDrive": "11 sa - 12 sa 30 dk (sınır beklemesi hariç)",
+      "estimatedBus": "15 sa - 18 sa",
+      "estimatedFlight": "1 sa 25 dk (uçuş süresi)",
+      "highways": [
+        "D110 / Tekirdağ-Keşan-İpsala (TR)",
+        "A2 Egnatia Odos & A1 (GR)"
+      ],
+      "borderGate": "İpsala (TR) / Kipi (GR)",
+      "tollInfo": "Yunanistan otoyollarında (Egnatia Odos ve A1) mesafeye bağlı nakit/kart gişe ücretleri uygulanır.",
+      "summary": "İpsala üzerinden Yunanistan'a uzanan bu uzun rota, Selanik ve Larisa üzerinden başkent Atina'ya ulaşır.",
+      "paragraphs": [
+        "Kuş uçuşu mesafe Ege Denizi üzerinden yalnızca yaklaşık 562 kilometre olsa da karayoluyla İstanbul'dan Atina'ya ulaşmak için kuzeyden dolanmak gerekir. İpsala Sınır Kapısı üzerinden toplam karayolu mesafesi yaklaşık 1.100 kilometredir.",
+        "Sınır geçildikten sonra Dedeağaç (Alexandroupoli), Gümülcine, İskeçe ve Kavala hattından Selanik'e (A2 Egnatia Odos) ulaşılır. Selanik'ten güneye dönülerek A1 otoyolu üzerinden Katerini, Larisa ve Lamia geçilip Atina'ya varılır.",
+        "Sürüş süresi sınır beklemesi hariç ortalama 11-12,5 saat sürdüğü için Selanik'te gece konaklamalı iki günlük bir plan hem güvenli hem de çok daha keyifli olur."
+      ],
+      "restStops": [
+        {
+          "name": "Keşan / İpsala",
+          "kmMark": "~215 - 245 km",
+          "note": "Sınır geçişi öncesi son yakıt ve dinlenme noktası."
+        },
+        {
+          "name": "Kavala / Selanik",
+          "kmMark": "~450 - 605 km",
+          "note": "Konaklama için en uygun şehirler."
+        },
+        {
+          "name": "Larisa / Lamia",
+          "kmMark": "~755 - 885 km",
+          "note": "Atina öncesi A1 otoyolu mola noktaları."
+        }
+      ],
+      "drivingTips": [
+        "Yeni tip çipli ehliyet, pasaport/Schengen vizesi, ruhsat ve Yeşil Sigorta belgelerinizi önceden hazırlayın.",
+        "Yunanistan'daki otoyol gişelerinde temassız kart veya nakit Euro bulundurmak pratiklik sağlar.",
+        "Atina şehir merkezine girmeden önce otopark ve araç erişim kurallarını kontrol edin."
+      ],
+      "bestSeason": "Mayıs-Haziran ve Eylül-Ekim ayları Ege-Yunanistan turu için en keyifli dönemdir.",
+      "alternativeRoute": "Süre kısıtınız varsa İstanbul-Atina arasında doğrudan uçuş (~1,5 saat) karayoluna kıyasla çok daha hızlıdır."
+    },
+    {
+      "slug": "trabzon-batum",
+      "originId": "tr-61",
+      "destId": "ge-bat",
+      "originName": "Trabzon",
+      "destName": "Batum",
+      "category": "international",
+      "title": "Trabzon - Batum (Gürcistan) Mesafe ve Sınır Geçiş Rehberi",
+      "metaDescription": "Trabzon Batum arası kaç km, Sarp Sınır Kapısı üzerinden kaç saat sürer? Kimlikle geçiş kuralları ve Gürcistan sürüş ipuçları.",
+      "roadKm": 205,
+      "directKm": 174,
+      "estimatedDrive": "2 sa 30 dk - 3 sa 30 dk (sınır yoğunluğuna göre)",
+      "estimatedBus": "3 sa 30 dk - 5 sa",
+      "estimatedFlight": "Karayolu ulaşımı tercih edilir",
+      "highways": [
+        "D010 Karadeniz Sahil Yolu",
+        "E70 (Gürcistan)"
+      ],
+      "borderGate": "Sarp Sınır Kapısı (Artvin / Kemalpaşa)",
+      "tollInfo": "D010 ücretsizdir. Gürcistan'a kendi aracıyla girişte zorunlu araç sigortası yaptırılması gerekir.",
+      "summary": "Doğu Karadeniz gezilerinin en popüler sınır ötesi rotası olan Trabzon-Batum hattı, kısa mesafesiyle günübirlik veya hafta sonu seyahatlerine uygundur.",
+      "paragraphs": [
+        "Trabzon ile Gürcistan'ın Karadeniz kıyısındaki liman şehri Batum arasındaki karayolu mesafesi yaklaşık 205 kilometredir. Rize ve Artvin'in Hopa ile Kemalpaşa ilçeleri geçilerek Sarp Sınır Kapısı'na ulaşılır.",
+        "Türkiye Cumhuriyeti vatandaşları yeni tip çipli kimlik kartı veya pasaport ile vizesiz geçiş yapabilmektedir. Yaya geçişleri çoğu zaman araçlı geçişlere kıyasla daha hızlı ilerleyebilir; bu nedenle birçok gezgin aracını Sarp yakınında bırakıp yürüyerek geçmeyi tercih eder.",
+        "Kendi aracıyla geçiş yapan sürücülerin Gürcistan zorunlu trafik sigortasını girişten sonra hemen yaptırması yasal bir zorunluluktur."
+      ],
+      "restStops": [
+        {
+          "name": "Rize / Çayeli",
+          "kmMark": "~75 - 95 km",
+          "note": "Çay bahçeleri manzaralı kısa mola noktaları."
+        },
+        {
+          "name": "Arhavi / Hopa",
+          "kmMark": "~165 - 180 km",
+          "note": "Sınır öncesi son akaryakıt ve ihtiyaç durağı."
+        }
+      ],
+      "drivingTips": [
+        "Sarp Sınır Kapısı'nda özellikle hafta sonu ve bayramlarda bekleme süresi ciddi şekilde uzayabilir.",
+        "Yurt dışı çıkış harcı ödemesi ve kimlik/pasaport kurallarını güncel resmi kaynaklardan doğrulayın.",
+        "Gürcistan'da hız limitlerine ve şehir içi park kurallarına özen gösterin."
+      ],
+      "bestSeason": "Mayıs-Ekim ayları kıyı yürüyüşü ve şehir gezisi için en uygun dönemdir.",
+      "alternativeRoute": "Sarp'ta yoğun araç kuyruğu varsa Hopa'da park edip yaya geçişi yapmak zaman kazandırabilir."
+    }
+  ],
+  "BORDER_GATES": [
+    {
+      "name": "Kapıkule",
+      "country": "Bulgaristan",
+      "city": "Edirne",
+      "usage": "Avrupa'ya en yoğun karayolu ve yolcu çıkış kapısı."
+    },
+    {
+      "name": "Hamzabeyli",
+      "country": "Bulgaristan",
+      "city": "Edirne",
+      "usage": "Kapıkule'ye alternatif yoğun kullanılan sınır kapısı."
+    },
+    {
+      "name": "İpsala",
+      "country": "Yunanistan",
+      "city": "Edirne",
+      "usage": "Selanik, Dedeağaç ve Atina yönü için ana kapı."
+    },
+    {
+      "name": "Pazarkule",
+      "country": "Yunanistan",
+      "city": "Edirne",
+      "usage": "Edirne merkezine yakın, özellikle yerel/turistik geçiş kapısı."
+    },
+    {
+      "name": "Sarp",
+      "country": "Gürcistan",
+      "city": "Artvin",
+      "usage": "Batum ve Kafkasya hattına açılan en yoğun doğu kapısı."
+    },
+    {
+      "name": "Türkgözü / Aktaş",
+      "country": "Gürcistan",
+      "city": "Ardahan",
+      "usage": "Tiflis ve Azerbaycan yönüne giden alternatif transit kapılar."
+    },
+    {
+      "name": "Gürbulak",
+      "country": "İran",
+      "city": "Ağrı",
+      "usage": "Doğubayazıt üzerinden Tebriz-Tahran yönüne ana karayolu kapısı."
+    },
+    {
+      "name": "Esendere",
+      "country": "İran",
+      "city": "Hakkari",
+      "usage": "Urmiye yönüne açılan güneydoğu sınır kapısı."
+    },
+    {
+      "name": "Kapıköy",
+      "country": "İran",
+      "city": "Van",
+      "usage": "Van'dan İran'a geçişlerde kullanılan doğu kapısı."
+    },
+    {
+      "name": "Habur",
+      "country": "Irak",
+      "city": "Şırnak",
+      "usage": "Erbil, Duhok ve Musul hattına açılan ana ticari ve yolcu kapısı."
+    }
+  ],
+  "REGIONAL_GUIDES": [
+    {
+      "name": "Marmara Bölgesi",
+      "emoji": "🌊",
+      "summary": "İstanbul, Bursa, Kocaeli, Tekirdağ, Edirne ve Çanakkale'yi kapsayan Marmara, Türkiye'nin en gelişmiş otoyol ve köprü ağına sahip bölgesidir. Osmangazi ve 1915 Çanakkale Köprüleri ile O-3, O-4 ve O-5 otoyolları seyahat sürelerini kısaltmıştır.",
+      "examples": [
+        "İstanbul → Bursa: ~155 km (O-5)",
+        "İstanbul → Edirne: ~235 km (O-3)",
+        "İstanbul → Çanakkale: ~310 km"
+      ]
+    },
+    {
+      "name": "Ege Bölgesi",
+      "emoji": "🏖️",
+      "summary": "İzmir, Aydın, Muğla, Denizli, Manisa, Kütahya, Afyonkarahisar ve Uşak illerinden oluşur. Otoyol bağlantıları ile yaz aylarında turizm merkezlerine erişim kolaylaşsa da Bodrum, Marmaris ve Çeşme hatlarında hafta sonu yoğunluğu yüksektir.",
+      "examples": [
+        "İzmir → Denizli: ~235 km",
+        "İzmir → Muğla: ~215 km",
+        "İzmir → Bodrum: ~245 km"
+      ]
+    },
+    {
+      "name": "Akdeniz Bölgesi",
+      "emoji": "🌺",
+      "summary": "Antalya, Mersin, Adana, Hatay, Isparta, Burdur, Osmaniye ve Kahramanmaraş'ı kapsar. Toros Dağları nedeniyle iç kesim geçişleri ile D400 sahil yolu birbirinden farklı sürüş deneyimleri sunar.",
+      "examples": [
+        "Antalya → Mersin: ~490 km (D400)",
+        "Antalya → Adana: ~550 km",
+        "Gaziantep → Hatay: ~190 km"
+      ]
+    },
+    {
+      "name": "İç Anadolu Bölgesi",
+      "emoji": "🌾",
+      "summary": "Ankara, Konya, Kayseri, Eskişehir, Nevşehir, Sivas ve Aksaray başta olmak üzere ülkenin karayolu kavşağıdır. Düz arazi yapısı sayesinde bölünmüş yollarda sürüş konforu yüksektir; kışın ise gizli buzlanma ve sis belirleyici olur.",
+      "examples": [
+        "Ankara → Konya: ~260 km",
+        "Ankara → Nevşehir: ~290 km",
+        "Ankara → Kayseri: ~325 km"
+      ]
+    },
+    {
+      "name": "Karadeniz Bölgesi",
+      "emoji": "🌲",
+      "summary": "Samsun, Trabzon, Ordu, Rize, Giresun, Bolu, Düzce ve Sinop gibi illeri kapsar. D010 Karadeniz Sahil Yolu kıyı erişimini kolaylaştırır; yayla ve iç vadi yolları ise yağış ve eğim nedeniyle daha dikkatli sürüş ister.",
+      "examples": [
+        "Trabzon → Samsun: ~335 km (D010)",
+        "Samsun → İstanbul: ~735 km",
+        "Trabzon → Rize: ~80 km"
+      ]
+    },
+    {
+      "name": "Doğu Anadolu Bölgesi",
+      "emoji": "🏔️",
+      "summary": "Erzurum, Van, Malatya, Elazığ, Kars, Ağrı ve Erzincan gibi yüksek rakımlı illeri barındırır. Uzun kış mevsiminde dağ geçitleri ve karayolu uyarılarını takip etmek güvenli yolculuk için kritik önemdedir.",
+      "examples": [
+        "Ankara → Erzurum: ~875 km",
+        "Ankara → Van: ~1.250 km",
+        "Erzurum → Kars: ~205 km"
+      ]
+    },
+    {
+      "name": "Güneydoğu Anadolu Bölgesi",
+      "emoji": "🏛️",
+      "summary": "Gaziantep, Şanlıurfa, Diyarbakır, Mardin, Adıyaman ve Batman'ı kapsar. Bölge tarihi rotalarıyla öne çıkar; yaz aylarında çok yüksek sıcaklıklar nedeniyle araç bakımına ve sıvı tüketimine dikkat edilmelidir.",
+      "examples": [
+        "Gaziantep → Şanlıurfa: ~150 km",
+        "Diyarbakır → Mardin: ~95 km",
+        "Ankara → Diyarbakır: ~1.015 km"
+      ]
+    }
+  ],
+  "SITE_FAQS": [
+    {
+      "q": "Türkiye illeri arasındaki karayolu mesafesi nasıl hesaplanır?",
+      "a": "Nereye Nereden, canlı OSRM (Open Source Routing Machine) karayolu yönlendirme servisini kullanarak iki şehir arasındaki gerçek sürüş güzergahını ve yaklaşık karayolu kilometresini hesaplar. Anlık trafik kesintileri veya geçici yol kapanmaları harita motoruna yansımadığında yedek olarak Haversine (küresel kuş uçuşu) mesafe üzerine bölgesel kıvrım katsayısı (1,26) uygulanır."
+    },
+    {
+      "q": "İstanbul'dan Ankara'ya kaç kilometre ve kaç saat sürer?",
+      "a": "O-4 Anadolu Otoyolu üzerinden İstanbul-Ankara arası yaklaşık 450 km'dir. Trafik yoğunluğuna bağlı olarak otomobille ortalama 4,5 ile 5,5 saat, otobüsle mola dahil 5,5 ile 6,5 saat sürer. Ayrıntılı sürüş bilgisi için İstanbul-Ankara rota rehberimizi inceleyebilirsiniz."
+    },
+    {
+      "q": "İzmir'den Antalya'ya araçla kaç kilometre ve kaç saat sürer?",
+      "a": "İzmir ile Antalya arasındaki karayolu mesafesi Aydın-Denizli-Korkuteli iç güzergahı üzerinden yaklaşık 455 km olup ortalama sürüş süresi 5,5 ile 6,5 saattir. Muğla-Fethiye-Kaş kıyı yolu seçilirse mesafe 520 km üzerine çıkar ve süre 7,5-9 saate ulaşabilir."
+    },
+    {
+      "q": "Tahmini seyahat süreleri nasıl belirlenir?",
+      "a": "Otomobil için OSRM tahmini süresi (yedek modda ~90 km/s ortalama hız), otobüs için karayolu süresinin 1,2 katı + her 4 saatlik sürüşe 45 dakika mola, uçak için kuş uçuşu mesafe (780 km/s) + 90 dakika havalimanı ve güvenlik süreci, tren için ~110 km/s, yürüyüş için ise ~5 km/s varsayımı kullanılır."
+    },
+    {
+      "q": "Yakıt masrafı hesabı nasıl özelleştirilir?",
+      "a": "Rota Özeti kartında yer alan yakıt simgesine tıklayarak güncel benzin, motorin veya LPG litre fiyatını (TL) ve aracınızın 100 kilometredeki ortalama tüketimini (L/100 km) girebilirsiniz. Böylece kendi aracınıza özel tahmini yakıt maliyetini anlık görebilirsiniz."
+    },
+    {
+      "q": "Komşu ülkelerin şehirleri arasındaki mesafeler dahil mi?",
+      "a": "Evet. Türkiye'nin 81 ilinin yanı sıra Yunanistan, Bulgaristan, Romanya, Gürcistan, Ermenistan, Azerbaycan, İran, Irak, Suriye, Kıbrıs, Lübnan ve Mısır'dan yaklaşık 30 büyük şehir arasında mesafe ve rota hesaplayabilirsiniz."
+    },
+    {
+      "q": "Türkiye'den yurt dışına kendi aracıyla çıkmak için neler gerekir?",
+      "a": "Genel olarak geçerli pasaport (Gürcistan gibi bazı ülkelerde yeni tip çipli kimlik), gerekliyse vize, yeni tip ehliyet, araç ruhsatı ve gidilecek ülkeyi kapsayan Uluslararası Trafik Sigortası (Yeşil Sigorta) gerekir. Araç başkasına veya şirkete aitse noter onaylı vekaletname aranır. Bazı ülkeler girişte zorunlu yerel sigorta veya e-vinyet talep eder."
+    },
+    {
+      "q": "Harita verileri hangi kaynaklardan sağlanır?",
+      "a": "Harita görselleştirmesi OpenStreetMap tabanlı katmanlar (CartoDB, OpenStreetMap, OpenTopoMap) ve Esri World Imagery uydu görüntüleriyle sağlanır. Rota çizimleri ve sürüş mesafeleri açık kaynaklı OSRM servisiyle üretilir."
+    },
+    {
+      "q": "Karbon ayak izi (CO2) hesabı nasıl yapılır?",
+      "a": "Ulaşım moduna göre kilometre başına ortalama emisyon katsayıları kullanılır: otomobil için ~120 g/km, otobüs için kişi başı ~35 g/km, uçak için ~175 g/km, tren için ~14 g/km ve yürüyüş için 0 g/km. Sonuçlar bilgilendirme ve karşılaştırma amaçlıdır."
+    },
+    {
+      "q": "Bu sitede sunulan mesafe ve süreler resmi navigasyon yerine geçer mi?",
+      "a": "Hayır. Nereye Nereden planlama ve ön bilgilendirme amaçlıdır. Anlık trafik, yol çalışması, kaza, feribot bekleme süresi ve sınır yoğunluğu gibi değişkenler nedeniyle yola çıkmadan önce canlı trafik destekli navigasyon ve resmi yol durumu duyuruları kontrol edilmelidir."
+    }
+  ]
+}
