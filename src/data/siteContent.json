@@ -754,7 +754,7 @@
     },
     {
       "q": "Harita verileri hangi kaynaklardan sağlanır?",
-      "a": "Harita görselleştirmesi OpenStreetMap tabanlı katmanlar (CartoDB, OpenStreetMap, OpenTopoMap) ve Esri World Imagery uydu görüntüleriyle sağlanır. Rota çizimleri ve sürüş mesafeleri açık kaynaklı OSRM servisiyle üretilir."
+      "a": "Harita görselleştirmesi OpenStreetMap tabanlı katmanlar (OpenStreetMap, OpenTopoMap) ve Esri World Imagery uydu görüntüleriyle sağlanır. Rota çizimleri ve sürüş mesafeleri açık kaynaklı OSRM servisiyle üretilir."
     },
     {
       "q": "Karbon ayak izi (CO2) hesabı nasıl yapılır?",

@@ -48,6 +48,10 @@
   border-radius: 1rem;
 }
 
+.leaflet-tile-pane.dark-tiles {
+  filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(92%) saturate(70%);
+}
+
 .leaflet-popup-content-wrapper {
   background: #111827 !important;
   color: #f3f4f6 !important;

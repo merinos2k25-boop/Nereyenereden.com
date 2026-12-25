@@ -301,7 +301,7 @@ for (const guide of ROUTE_GUIDES) {
         <ul>
           <li>OpenStreetMap: Sokak ve karayolu altlık haritaları.</li>
           <li>OSRM (Open Source Routing Machine): Canlı karayolu güzergah ve mesafe motoru.</li>
-          <li>CartoDB &amp; Esri World Imagery: Harita katmanları ve uydu görüntüleri.</li>
+          <li>Esri World Imagery &amp; OpenTopoMap: Uydu ve topografik harita katmanları.</li>
         </ul>
         <p>Öneri ve düzeltme bildirimleriniz için <a href="/iletisim" style="color:#60a5fa">İletişim</a> sayfamızdan bize ulaşabilirsiniz.</p>
       </article>`,
@@ -341,7 +341,7 @@ for (const guide of ROUTE_GUIDES) {
         <h2>Çerezler ve Google AdSense</h2>
         <p>Sitemiz Google AdSense reklam hizmetini kullanabilir. Google ve üçüncü taraf reklam sağlayıcılar, ziyaretçilerin önceki ziyaretlerine dayalı reklam sunmak için çerezler kullanabilir. Kullanıcılar Google Reklam Ayarları sayfasından kişiselleştirilmiş reklamları devre dışı bırakabilir.</p>
         <h2>Üçüncü Taraf Harita Servisleri</h2>
-        <p>Harita görselleri ve rota çizimleri için OpenStreetMap, CartoDB, Esri World Imagery, OpenTopoMap ve OSRM servisleri kullanılır.</p>
+        <p>Harita görselleri ve rota çizimleri için OpenStreetMap, Esri World Imagery, OpenTopoMap ve OSRM servisleri kullanılır.</p>
         <h2>KVKK ve İletişim</h2>
         <p>Gizlilik talepleriniz için: <a href="mailto:iletisim@nereyenereden.com.tr" style="color:#60a5fa">iletisim@nereyenereden.com.tr</a></p>
       </article>`,

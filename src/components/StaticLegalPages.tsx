@@ -26,7 +26,7 @@ export const AboutPage: React.FC = () => (
     <ul className="list-disc list-inside space-y-1.5">
       <li><strong>OpenStreetMap:</strong> Sokak ve karayolu altlık haritaları.</li>
       <li><strong>OSRM (Open Source Routing Machine):</strong> Canlı karayolu güzergah ve mesafe hesaplama motoru.</li>
-      <li><strong>CartoDB & Esri World Imagery:</strong> Karanlık tema ve uydu harita katmanları.</li>
+      <li><strong>Esri World Imagery & OpenTopoMap:</strong> Uydu görüntüsü ve topografik harita katmanları.</li>
       <li><strong>Açık Coğrafi Koordinatlar:</strong> İl merkezleri ve komşu şehirlerin konum verileri.</li>
     </ul>
 
@@ -243,7 +243,7 @@ export const PrivacyPolicyPage: React.FC = () => (
 
     <h3 className="text-lg font-bold text-white">3. Üçüncü Taraf Harita ve Yönlendirme Servisleri</h3>
     <p>
-      Harita görsellerini ve gerçek karayolu rotasını oluşturmak için OpenStreetMap, CartoDB, Esri World Imagery,
+      Harita görsellerini ve gerçek karayolu rotasını oluşturmak için OpenStreetMap, Esri World Imagery,
       OpenTopoMap ve OSRM servislerine standart HTTP istekleri gönderilir. Bu sağlayıcılar teknik olarak IP adresinizi
       ve tarayıcı başlık bilgisini kendi gizlilik politikaları çerçevesinde işleyebilir.
     </p>
@@ -298,7 +298,7 @@ export const TermsPage: React.FC = () => (
     <p>
       Sitenin tasarımı, özgün rota rehberi metinleri, bileşen yapısı ve marka kimliği Nereye Nereden'e aittir.
       İzinsiz toplu kopyalama ve yeniden yayınlama yapılamaz. Harita altlıkları ise ilgili açık kaynak ve lisans
-      koşulları (© OpenStreetMap katkıda bulunanları, © CARTO, Esri) çerçevesinde atıfla gösterilir.
+      koşulları (© OpenStreetMap katkıda bulunanları, Esri) çerçevesinde atıfla gösterilir.
     </p>
 
     <h3 className="text-lg font-bold text-white">4. Dış Bağlantılar</h3>

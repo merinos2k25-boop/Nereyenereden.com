@@ -16,6 +16,29 @@ interface MapComponentProps {
 
 export type TileLayerType = 'dark' | 'streets' | 'satellite' | 'topo';
 
+const TILE_PROVIDERS: Record<TileLayerType, { url: string; attribution: string; name: string }> = {
+  dark: {
+    url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+    attribution: '&copy; OpenStreetMap contributors',
+    name: '🌙 Karanlık Gece',
+  },
+  streets: {
+    url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+    attribution: '&copy; OpenStreetMap contributors',
+    name: '🗺️ Modern Sokak',
+  },
+  satellite: {
+    url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+    attribution: 'Tiles &copy; Esri',
+    name: '🛰️ Gerçekçi Uydu',
+  },
+  topo: {
+    url: 'https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',
+    attribution: 'Map data: &copy; OpenStreetMap',
+    name: '⛰️ Topografik Arazi',
+  },
+};
+
 export const MapComponent: React.FC<MapComponentProps> = ({
   origin,
   destination,
@@ -29,32 +52,10 @@ export const MapComponent: React.FC<MapComponentProps> = ({
   const leafletMapRef = useRef<L.Map | null>(null);
   const markersLayerRef = useRef<L.LayerGroup | null>(null);
   const polylineLayerRef = useRef<L.LayerGroup | null>(null);
+  const tileLayerRef = useRef<L.TileLayer | null>(null);
 
   const [activeTile, setActiveTile] = useState<TileLayerType>('dark');
   const [showAllCityPins, setShowAllCityPins] = useState(false);
-
-  const tileProviders: Record<TileLayerType, { url: string; attribution: string; name: string }> = {
-    dark: {
-      url: 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',
-      attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
-      name: '🌙 Karanlık Gece',
-    },
-    streets: {
-      url: 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
-      attribution: '&copy; OpenStreetMap contributors',
-      name: '🗺️ Modern Sokak',
-    },
-    satellite: {
-      url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
-      attribution: 'Tiles &copy; Esri',
-      name: '🛰️ Gerçekçi Uydu',
-    },
-    topo: {
-      url: 'https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',
-      attribution: 'Map data: &copy; OpenStreetMap',
-      name: '⛰️ Topografik Arazi',
-    },
-  };
 
   useEffect(() => {
     if (!mapRef.current || leafletMapRef.current) return;
@@ -67,12 +68,6 @@ export const MapComponent: React.FC<MapComponentProps> = ({
 
     L.control.zoom({ position: 'bottomright' }).addTo(map);
 
-    const currentTileConfig = tileProviders.dark;
-    L.tileLayer(currentTileConfig.url, {
-      maxZoom: 19,
-      attribution: currentTileConfig.attribution,
-    }).addTo(map);
-
     markersLayerRef.current = L.layerGroup().addTo(map);
     polylineLayerRef.current = L.layerGroup().addTo(map);
 
@@ -81,6 +76,7 @@ export const MapComponent: React.FC<MapComponentProps> = ({
     return () => {
       map.remove();
       leafletMapRef.current = null;
+      tileLayerRef.current = null;
     };
   }, []);
 
@@ -88,17 +84,21 @@ export const MapComponent: React.FC<MapComponentProps> = ({
     const map = leafletMapRef.current;
     if (!map) return;
 
-    map.eachLayer((layer) => {
-      if (layer instanceof L.TileLayer) {
-        map.removeLayer(layer);
-      }
-    });
+    if (tileLayerRef.current) {
+      map.removeLayer(tileLayerRef.current);
+      tileLayerRef.current = null;
+    }
 
-    const config = tileProviders[activeTile];
-    L.tileLayer(config.url, {
+    const config = TILE_PROVIDERS[activeTile];
+    tileLayerRef.current = L.tileLayer(config.url, {
       maxZoom: 19,
       attribution: config.attribution,
     }).addTo(map);
+
+    const tilePane = map.getPane('tilePane');
+    if (tilePane) {
+      tilePane.classList.toggle('dark-tiles', activeTile === 'dark');
+    }
   }, [activeTile]);
 
   useEffect(() => {
@@ -280,13 +280,13 @@ export const MapComponent: React.FC<MapComponentProps> = ({
       </div>
 
       {/* 2. HARİTA TİPİ SEÇİCİ ŞERİDİ (YUKARIDA) */}
-      <div className="flex items-center justify-between bg-slate-900/90 border border-slate-800 p-1.5 rounded-2xl shadow-lg overflow-x-auto">
-        <div className="text-[11px] font-bold text-slate-400 px-2.5 flex items-center gap-1.5 uppercase tracking-wider">
+      <div className="flex flex-wrap items-center justify-between gap-2 bg-slate-900/90 border border-slate-800 p-1.5 rounded-2xl shadow-lg">
+        <div className="text-[11px] font-bold text-slate-400 px-2.5 flex items-center gap-1.5 uppercase tracking-wider shrink-0">
           <Layers className="w-3.5 h-3.5 text-blue-400" />
           <span>HARİTA KATMANI:</span>
         </div>
-        <div className="flex items-center gap-1.5 overflow-x-auto">
-          {(Object.keys(tileProviders) as TileLayerType[]).map((key) => (
+        <div className="flex flex-wrap items-center gap-1.5">
+          {(Object.keys(TILE_PROVIDERS) as TileLayerType[]).map((key) => (
             <button
               key={key}
               onClick={() => setActiveTile(key)}
@@ -296,7 +296,7 @@ export const MapComponent: React.FC<MapComponentProps> = ({
                   : 'text-slate-300 hover:bg-slate-800 hover:text-white'
               }`}
             >
-              {tileProviders[key].name}
+              {TILE_PROVIDERS[key].name}
             </button>
           ))}
         </div>
